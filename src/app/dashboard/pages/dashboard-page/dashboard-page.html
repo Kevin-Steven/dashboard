@@ -1,0 +1,19 @@
+<div class="h-screen bg-[#020512] text-slate-300">
+  <div class="flex h-screen overflow-hidden">
+    <menu-lateral />
+
+    <section class="flex flex-col h-screen flex-1 bg-[#020512] overflow-hidden">
+      <top-bar />
+
+      <div class="p-6 flex-1 overflow-y-auto">
+        <div class="rounded-xl p-1">
+          <div class="h-full w-full rounded-[0.75rem]">
+            <router-outlet />
+          </div>
+        </div>
+      </div>
+      
+    </section>
+
+  </div>
+</div>
