@@ -2,6 +2,9 @@
 
 Este es un proyecto en desarrollo construido con Angular 20 (standalone components) y TailwindCSS v4. Se está diseñando un layout de dashboard con barra lateral, top bar, enrutamiento con lazy load y una página de inicio con tarjetas de métricas y actividad reciente.
 
+![Uploading image.png…]()
+
+
 ## Tech stack
 
 - Angular 20 (`@angular/* 20.1.x`)
