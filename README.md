@@ -8,7 +8,7 @@
 
 Dashboard construido con **Angular 20** (standalone components) y **TailwindCSS v4**. Diseño de layout con barra lateral fija, top bar, enrutamiento con lazy load y página de inicio con tarjetas de métricas y actividad reciente.
 
-![Kevin Barzola — Dashboard](https://github.com/Kevin-Steven/dashboard/blob/7513741ad4f303af9f3d260b20d1f8dab65d8669/public/mockup/dashboard-practice.webp)
+![Kevin Barzola — Dashboard](https://github.com/Kevin-Steven/dashboard/blob/5d913a1468343d834c28d0b24c86283442cf6eb9/public/mockup/dashboard.png)
 
 ---
 
