@@ -2,7 +2,7 @@
 
 Este es un proyecto en desarrollo construido con Angular 20 (standalone components) y TailwindCSS v4. Se está diseñando un layout de dashboard con barra lateral, top bar, enrutamiento con lazy load y una página de inicio con tarjetas de métricas y actividad reciente.
 
-![Kevin Barzola — Dashboard](https://github.com/Kevin-Steven/kevin-barzola-portfolio/blob/d08da3e425ea11c65b8004b5dc425d5fb3aa6b77/public/assets/mockup/hero.png](https://github.com/Kevin-Steven/dashboard/tree/698da2631f36d56f52a7282ddaaf0b3747d26915/public/mockup)
+![Kevin Barzola — Dashboard][(https://github.com/Kevin-Steven/kevin-barzola-portfolio/blob/d08da3e425ea11c65b8004b5dc425d5fb3aa6b77/public/assets/mockup/hero.png](https://github.com/Kevin-Steven/dashboard/tree/698da2631f36d56f52a7282ddaaf0b3747d26915/public/mockup)](https://github.com/Kevin-Steven/kevin-barzola-portfolio/blob/d7ebd435e1b99bfec88389ea5b3b6fe4a4813c88/public/assets/works/dashboard-practice.webp)
 
 
 ## Tech stack
