@@ -175,7 +175,7 @@ No es obligatorio `tailwind.config.*` a menos que se requiera personalización a
 - Email: `kbarzolav.istjba@gmail.com`
 - GitHub: https://github.com/Kevin-Steven
 - LinkedIn: https://www.linkedin.com/in/kevin-steven/
-- WhatsApp: [+593 99 370 2610](https://wa.me/593993702610)
+
 
 ---
 
