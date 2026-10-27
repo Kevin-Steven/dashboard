@@ -1,12 +1,13 @@
 # Kevin Barzola — Dashboard
 
-![Angular](https://img.shields.io/badge/Angular-20-DD0031?logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?logo=typescript&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-22-DD0031?logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-6.0-3178C6?logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)
+![pnpm](https://img.shields.io/badge/pnpm-12-F69220?logo=pnpm&logoColor=white)
 
-> Última actualización: **Agosto 2026** (proyecto en desarrollo — layout de dashboard con sidebar, top bar y lazy routing)
+> Última actualización: **Octubre 2026** (proyecto en desarrollo — layout de dashboard con sidebar, top bar y lazy routing)
 
-Dashboard construido con **Angular 20** (standalone components) y **TailwindCSS v4**. Diseño de layout con barra lateral fija, top bar, enrutamiento con lazy load y página de inicio con tarjetas de métricas y actividad reciente.
+Dashboard construido con **Angular 22** (standalone components) y **TailwindCSS v4**. Diseño de layout con barra lateral fija, top bar, enrutamiento con lazy load y página de inicio con tarjetas de métricas y actividad reciente.
 
 ![Kevin Barzola — Dashboard](https://github.com/Kevin-Steven/dashboard/blob/5d913a1468343d834c28d0b24c86283442cf6eb9/public/mockup/dashboard.png)
 
@@ -16,10 +17,11 @@ Dashboard construido con **Angular 20** (standalone components) y **TailwindCSS 
 
 | Capa | Tecnología | Detalle |
 |---|---|---|
-| **Framework** | Angular 20 | Standalone components, signals, nuevo control flow (`@if`, `@for`, `@switch`) |
+| **Framework** | Angular 22 | Standalone components, signals, nuevo control flow (`@if`, `@for`, `@switch`) |
 | **Router** | Angular Router | Lazy `loadComponent`, rutas hijas con layout anidado |
 | **Estilos** | TailwindCSS v4 | Configuración via PostCSS (`@tailwindcss/postcss`) — sin `tailwind.config.*` |
-| **Lenguaje** | TypeScript 5.8 | Strict mode |
+| **Lenguaje** | TypeScript 6.0 | Strict mode |
+| **Package manager** | pnpm 12 | Lockfile `pnpm-lock.yaml`, config en `pnpm-workspace.yaml` |
 | **Iconografía** | Heroicons | SVG inline (`h-5 w-5`) |
 
 ---
@@ -27,7 +29,7 @@ Dashboard construido con **Angular 20** (standalone components) y **TailwindCSS 
 ## Requisitos
 
 - **Node.js** (recomendado LTS)
-- **npm**
+- **pnpm** (`npm install -g pnpm` o Corepack)
 
 ---
 
@@ -36,19 +38,19 @@ Dashboard construido con **Angular 20** (standalone components) y **TailwindCSS 
 ### 1) Instalar dependencias
 
 ```bash
-npm install
+pnpm install
 ```
 
 ### 2) Entorno de desarrollo
 
 ```bash
-npm start             # http://localhost:4200
+pnpm start            # http://localhost:4200
 ```
 
 ### 3) Build de producción
 
 ```bash
-npm run build         # Output en dist/
+pnpm build            # Output en dist/
 ```
 
 ---
@@ -83,6 +85,8 @@ dashboard/
 ├── .postcssrc.json                  # Config PostCSS (@tailwindcss/postcss)
 ├── angular.json
 ├── package.json
+├── pnpm-lock.yaml                   # Lockfile de pnpm
+├── pnpm-workspace.yaml              # Config de pnpm (allowBuilds, overrides)
 └── tsconfig.json
 ```
 
@@ -156,9 +160,9 @@ No es obligatorio `tailwind.config.*` a menos que se requiera personalización a
 
 | Comando | Acción |
 |---|---|
-| `npm start` | Servidor de desarrollo en `http://localhost:4200` |
-| `npm run build` | Build de producción a `dist/` |
-| `npm test` | Tests unitarios |
+| `pnpm start` | Servidor de desarrollo en `http://localhost:4200` |
+| `pnpm build` | Build de producción a `dist/` |
+| `pnpm test` | Tests unitarios (Karma + Jasmine) |
 
 ---
 
